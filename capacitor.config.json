@@ -1,0 +1,9 @@
+{
+  "appId": "co.rutacampo.app",
+  "appName": "RutaCampo",
+  "webDir": ".",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}
